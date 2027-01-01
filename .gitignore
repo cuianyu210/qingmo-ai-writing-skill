@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & local keys (never commit)
+.env
+.env.*
+*.dpapi
+*.key
+*.pem
+api_key
+*key*.txt
+写作key.txt
+
+# Local runtime state & job artifacts
+.qingmo/
+jobs/
+*.result.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
