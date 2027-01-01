@@ -54,3 +54,7 @@ python scripts/qingmo_rewrite.py rewrite --file draft.md --title "文档标题" 
 ```
 
 完整工作流与退出码说明见 [SKILL.md](./SKILL.md)。
+
+## 开源协议
+
+本项目采用 [GNU General Public License v3.0 (GPL-3.0)](./LICENSE) 开源。
